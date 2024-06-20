@@ -2,7 +2,9 @@
 [Here](https://docs.google.com/document/d/18NguwnSHLoA2ZuXTQED9g4B86dt9tKMLYTAWctGvrfs/edit?usp=sharing) is the link to our annotated bibliography.
 
 
-Annotated Bibliography
+
+### Annotated Bibliography
+
 Format: American Political Science Association (APSA)
 Submitted by: Joseph Thomas, Kayla Ahrndt, Khalilah Karriem, Santana Etchison, and Adri Silva
 
