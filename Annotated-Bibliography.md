@@ -5,13 +5,13 @@
 
 ### Annotated Bibliography
 
-Format: American Political Science Association (APSA)
+_Format: American Political Science Association (APSA)_
 
-Submitted by: Joseph Thomas, Kayla Ahrndt, Khalilah Karriem, Santana Etchison, and Adri Silva
+_Submitted by: Joseph Thomas, Kayla Ahrndt, Khalilah Karriem, Santana Etchison, and Adri Silva_
 
-Deliverable for
-The TN Disenfranchisement Project
-19 June 2024
+_Deliverable for_
+_The TN Disenfranchisement Project_
+_19 June 2024_
 
 Betts-Gaston, Avalon, Christopher Uggen, Ryan Larson, Sarah Shannon, and Robert Stewart. 2022. “Disenfranchisement In 2022.” In Locked Out 2022: Estimates Of People Denied Voting Rights Due To A Felony Conviction, 6–10. The Sentencing Project.
 
