@@ -6,6 +6,7 @@
 ### Annotated Bibliography
 
 Format: American Political Science Association (APSA)
+
 Submitted by: Joseph Thomas, Kayla Ahrndt, Khalilah Karriem, Santana Etchison, and Adri Silva
 
 Deliverable for
