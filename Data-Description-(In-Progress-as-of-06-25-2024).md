@@ -5,7 +5,7 @@
 _Submitted by: Joseph Thomas, Kayla Ahrndt, Khalilah Karriem, Santana Etchison, and Adri Silva_
 
 _Deliverable for_
-_The TN Disenfranchisement Project, 24 June 2024_
+_The TN Disenfranchisement Project, 25 June 2024_
 
 ##### 1. Data Provenance (as of Jun 24, 2024)  
 The data collected for this project thus far comes from the Tennessee Department of Corrections and the Tennessee Secretary of State. We have requested additional raw datasets from the Tennessee Department of Corrections, the Sentencing Project, and the Tennessee Advisory Committee to the U.S. Commission on Civil Rights. The data from the Tennessee Department of Corrections compiles the total felon population by county of conviction in Tennessee and the total number of incarcerated people in Tennessee by their specific type of felony charge. Additionally, the Tennessee Department of Corrections provides a map of correctional facilities by the districts—or clusters of counties—they serve. The data from the Tennessee Secretary of State lists the specific felony convictions that permanently prevent an individual from registering and voting.   
