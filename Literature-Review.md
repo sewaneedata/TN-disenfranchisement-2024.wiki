@@ -4,6 +4,10 @@
 
 ### Literature Review  
 
+_Submitted by: Joseph Thomas, Kayla Ahrndt, Khalilah Karriem, Santana Etchison, and Adri Silva_
+
+_Deliverable for The TN Disenfranchisement Project, 20 June 2024_
+
 Scholars readily agree that voter disenfranchisement perpetuates the racially exclusionary origins of the United States’ political process (Uggen, Larson, Shannon, and Stewart, 2023; Okechukwu, 2022; Manza and Uggen, 2004; Goldman, 2004; Burm, 2023; Blessett, 2015). Consequently, many studies find that voter disenfranchisement disproportionately impacts minority groups and particularly African Americans (Middlemass, 2006; King and Erickson, 2016; Cottrell, Herron, Rodriguez, and Smith, 2019; Burm, 2023; Budd and Threadcraft, 2022; Blessett, 2015; Betts-Gaston, Uggen, Larson, Shannon, and Stewart, 2022). The following literature review provides a conceptual definition of voter disenfranchisement, the implications of voter disenfranchisement, and the gaps in the literature.  
 
 The literature defines voter disenfranchisement as the process of denying the right to vote (King and Erickson, 2016; Daniels, 2020; Betts-Gaston, 2022; Manza and Uggen, 2004; Blain, 2003). Disenfranchisement can also be viewed from the perspective of individual felons in their communities who lose their voting rights as one of many collateral consequences of a felony conviction. Betts-Gaston (2022) uses the word disproportionate to describe how African Americans could be living in fair and sustainable conditions together if they were allowed to vote after being incarcerated. Blain (2003) describes felony disenfranchisement laws as “state-level rules that strip voting rights from citizens who have been convicted of certain crimes” (49). All these authors agree that disenfranchisement disproportionately affects minority communities, particularly African Americans (King and Erickson, 2016; Daniels, 2020; Betts-Gaston, 2022; Manza and Uggen, 2004; Blain, 2003). They acknowledge that disenfranchisement laws, especially those related to felony convictions, have a significant impact on reducing political participation among these groups.   
