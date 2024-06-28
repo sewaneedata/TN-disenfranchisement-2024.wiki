@@ -1,5 +1,5 @@
 ### Links
-[Here](https://www.canva.com/design/DAGJboWZi_I/Xkw3T4X9rATk18gx3dVqeg/edit) is the link to the presentation for our Goal-Setting, Acceptance Criteria, and Pre-Mortem Presentation.
+[Here](https://www.canva.com/design/DAGJboWZi_I/Xkw3T4X9rATk18gx3dVqeg/edit) is the link to the presentation for our Goal-Setting, Acceptance Criteria, and Pre-Mortem Presentation.   
 [Here](https://docs.google.com/document/d/1BKukiIYJjmUqLnPLio3SRl9CxE898pU1br4BuxxLRlg/edit?usp=sharing) is a link to the document where we developed our problem statement.
 
 ### Goal-Setting, Acceptance Criteria, and Pre-Mortem
@@ -18,7 +18,7 @@ The goal of the project is to determine how many votes are lost due to voter dis
 
 ##### _Minimum Viable Outcome_
 * An estimate of the number of people impacted by county, paired with the narrative. 
-* 5 to 10 smaller counties, sorted by income; specifically, the poorest counties, possibly combined with one or two high income counties or another contrasting demographic to compare and contrast. Look at income rather than race, poorer counties, because studies have also confirmed that disenfranchisement definitively impacts race. 
+* 5 to 10 of the poorest counties, possibly combined with one or two high income counties or another contrasting demographic to compare and contrast. 
 * Data from 2012 or later. 
 * Reproducible from credible sources.  
 
