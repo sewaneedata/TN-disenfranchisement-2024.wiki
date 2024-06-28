@@ -11,12 +11,12 @@ To mitigate these challenges, we have defined a minimum viable outcome in collab
 The goal of the project is to determine how many votes are lost due to voter disenfranchisement in each county of Tennessee.  
 
 ##### Successful Outcomes
-####### Aspirational Outcome
+##### _Aspirational Outcome_
 * Data from 2016 at the earliest; the most recent data possible is the ideal.  
 * Data on felony conviction numbers by type from all Tennessee counties.  
 * Data that focuses specifically on Tennessee counties with demographics in detail.  
 
-####### Minimum Viable Outcome
+##### _Minimum Viable Outcome_
 * An estimate of the number of people impacted by county, paired with the narrative. 
 * 5 to 10 smaller counties, sorted by income; specifically, the poorest counties, possibly combined with one or two high income counties or another contrasting demographic to compare and contrast. Look at income rather than race, poorer counties, because studies have also confirmed that disenfranchisement definitively impacts race. 
 * Data from 2012 or later. 
