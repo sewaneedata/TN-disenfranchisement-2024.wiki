@@ -1,6 +1,6 @@
 ### Links
 [Here](https://www.canva.com/design/DAGJboWZi_I/Xkw3T4X9rATk18gx3dVqeg/edit) is the link to the presentation for our Goal-Setting, Acceptance Criteria, and Pre-Mortem Presentation.   
-[Here](https://docs.google.com/document/d/1BKukiIYJjmUqLnPLio3SRl9CxE898pU1br4BuxxLRlg/edit?usp=sharing) is a link to the document where we developed our problem statement.
+[Here](https://docs.google.com/document/d/1BKukiIYJjmUqLnPLio3SRl9CxE898pU1br4BuxxLRlg/edit?usp=sharing) is a link to the document where we developed our Goal-Setting, Acceptance Criteria, and Pre-Mortem.
 
 ### Goal-Setting, Acceptance Criteria, and Pre-Mortem
 The literature in felony disenfranchisement fails to gather and analyze recent county-level data specific to Tennessee. Therefore, the goal of the project is to determine how many votes are lost due to voter disenfranchisement in each county of Tennessee. The ideal outcome for this project is to collect data from 2016 at the earliest that includes the number of individuals with felony convictions by type from all counties in Tennessee. Additionally, the data set should include demographic information in detail. However, there are some potential roadblocks cited by the literature and foreseen by the researchers of this project. Specifically, scholars state that there is simply very limited data on the topic and thus make a lot of speculations (Bridgett and Erickson, 2016; Cottrell, Herron, Rodriguez, and Smith, 2019; Manza and Uggen, 2004).   
