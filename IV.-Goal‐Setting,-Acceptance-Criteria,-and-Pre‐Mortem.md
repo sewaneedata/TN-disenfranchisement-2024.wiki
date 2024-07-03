@@ -1,5 +1,5 @@
 ### Links
-[Here](https://www.canva.com/design/DAGJboWZi_I/Xkw3T4X9rATk18gx3dVqeg/edit) is the link to the presentation for our Goal-Setting, Acceptance Criteria, and Pre-Mortem Presentation.   
+[Here](https://drive.google.com/file/d/1WLNcV_ltgdl0SgYZzjv3YZQKCtpqTFNZ/view?usp=drive_link) is the link to the presentation for our Goal-Setting, Acceptance Criteria, and Pre-Mortem Presentation.   
 [Here](https://docs.google.com/document/d/1BKukiIYJjmUqLnPLio3SRl9CxE898pU1br4BuxxLRlg/edit?usp=sharing) is a link to the document where we developed our Goal-Setting, Acceptance Criteria, and Pre-Mortem.
 
 ### Goal-Setting, Acceptance Criteria, and Pre-Mortem
