@@ -1,4 +1,4 @@
-[Here](https://drive.google.com/file/d/1t2YZxbc0fmXIy5WaWYbpi2K5GgGLp41O/view?usp=drive_link)
+[Here](https://drive.google.com/file/d/1t2YZxbc0fmXIy5WaWYbpi2K5GgGLp41O/view?usp=drive_link) is the link to the presentation for our Project Plan.
 Week of June 30 - July 6th, 2024
 * Product Proposal
 * Project Plan
