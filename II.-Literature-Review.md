@@ -2,7 +2,7 @@
 [Here](https://docs.google.com/document/d/18NguwnSHLoA2ZuXTQED9g4B86dt9tKMLYTAWctGvrfs/edit?usp=sharing) is the link to our annotated bibliography. 
 
 [Here](https://docs.google.com/document/d/1oheQ3qxTExClaePewYd0kiZQ1MucFospXb1Ubysuzus/edit?usp=sharing) is the link to our literature review.  
-[Here](https://www.canva.com/design/DAGIxpgFyx0/WxMFX47mIedwQDUfS0fSIg/edit) is the link to our literature review presentation slides.
+[Here] (https://drive.google.com/file/d/12zXuOeNNCH6IVecp78CM77Q4WF7n827Z/view?usp=drive_link) is the link to our literature review presentation slides.
 
 ### Literature Review  
 
