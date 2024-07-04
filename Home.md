@@ -47,6 +47,7 @@ Project Pitch
 Goal-setting and acceptance Criteria
 
 ### Pre-mortem
+
 We will include the link to our Pre-mortem dashboard here. 
 
      The literature in felony disenfranchisement fails to gather and analyze recent county-level data specific to Tennessee. Therefore, the goal of the project is to determine how many votes are lost due to voter disenfranchisement in each county of Tennessee. The ideal outcome for this project is to collect data from 2016 at the earliest that includes the number of individuals with felony convictions by type from all counties in Tennessee. Additionally, the data set should include demographic information in detail. However, there are some potential roadblocks cited by the literature and foreseen by the researchers of this project. Specifically, scholars state that there is simply very limited data on the topic and thus make a lot of speculations (Bridgett and Erickson, 2016; Cottrell, Herron, Rodriguez, and Smith, 2019; Manza and Uggen, 2004). 
