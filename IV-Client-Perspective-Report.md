@@ -1,5 +1,17 @@
 [Here](https://docs.google.com/document/d/1Jweaeps8GaEjy780FrydJ0dddAMp_s6Ub84Ki6j6sQk/edit?usp=drive_link) is the link to our Client Perspective Report.
 
-hi
+**Client Perspective Report**
 
-hi
+I am a Political Science Professor at Middle Tennessee State University. I work with grassroots and civil rights organizations focusing on voting rights, police accountability, economic and criminal justice, and nonviolent (police) training. I am passionate about educating everyone on the importance of voting rights. I have served as the President of the National Conference of Black Political Scientists and on the Tennessee Advisory Committee for the US Commission on Civil Rights. I consider myself to be a “Scholar-Activist” and have written many books, articles, and other publications on civil rights and the voting power of African Americans.
+	I pitched the TN Disenfranchisement Project to Sewanee Datalab because at least 450,000 individuals in Tennessee are being deprived of their right to vote due to incarceration, disproportionately affecting African American voters. We are partnering with organizations I have worked for and with in the past, The Free the Vote Coalition and Free Hearts, to determine which counties are the most affected by disenfranchisement. I care deeply about “academically-informed advocacy” and all research being grounded in peer-reviewed scholarship. We aim to measure the number of missing voters by county in TN due to disenfranchisement, Legal-Financial Obligations, and the arduous process of completing certificates of restoration. 
+By finding and analyzing state- and county-specific data, we can see how severely different county populations are affected and how severely disenfranchisement impacts state and local elections in the state of Tennessee.
+
+
+
+
+
+
+
+Dr. Franklin is a Political Science Professor at Middle Tennessee State University, collaborating with grassroots and civil rights organizations focusing on voting rights, police accountability, economic and criminal justice, and nonviolent (police) training. He is passionate about educating everyone on the importance of voting rights. He has served as the President of the National Conference of Black Political Scientists and on the Tennessee Advisory Committee for the US Commission on Civil Rights. He considers himself to be a “Scholar-Activist” and have authored numerous books, articles, and other publications on civil rights and the voting power of African Americans.
+Dr.Franklin pitched the TN Disenfranchisement Project to Sewanee Datalab because at least 450,000 individuals in Tennessee are being deprived of their right to vote due to incarceration, disproportionately affecting African American voters. He is partnering with organizations he has worked with in the past, such as The Free the Vote Coalition and Free Hearts, to assess which counties are most impacted by disenfranchisement. He prioritizes "academically-informed advocacy" and ensures all research is grounded in peer-reviewed scholarship. His goal is to quantify the number of voters not participating in TN elections by county due to disenfranchisement, Legal-Financial Obligations, and the rigorous process of completing certificates of restoration.
+Through the discovery and analysis of state- and county-specific data, Dr.Franklin aims to highlight the severity of disenfranchisement's impact on different county populations and its implications for state and local elections in Tennessee.
