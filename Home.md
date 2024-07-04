@@ -26,6 +26,7 @@ The literature defines voter disenfranchisement as the process of denying the ri
 For the purposes of this project, disenfranchisement will be conceptually defined using the common and invariable elements above: The process of denying people who have been incarcerated due to felony charges their right to vote (King and Erickson, 2016; Daniels, 2020; Betts-Gaston, 2022; Manza and Uggen, 2004; Blain, 2003).
 	
 As stated previously, scholars report that those disproportionately affected by disenfranchisement are people of color, but specifically the African American community (Betts-Gaston, Avalon, Uggen, Larson, Shannon, and Stewart, 2023; Blessett, 2015; Budd, Stammen, and Threadcraft 2022; Burm, 2023; Cottrell, Herron, Rodriguez, and Smith, 2019; King and Erickson. 2016; Manza and Uggen, 2004; Middlemass, 2006; Miles, 2004; Okechukwu, 2022). Earlier work by scholars show that in the year 2010, 193,401 African Americans were disenfranchised in Tennessee. (Cottrell, Herron , Rodriguez, and Smith. 2019). Current work by scholars state that those disenfranchised in Tennessee range from anywhere between 450,000-470,000 (Burm, 2023;Betts-Gaston, Avalon, Uggen, Larson, Shannon, and Stewart, 2022). With the data given by multiple scholars, it is clear that the problem of disenfranchisement in Tennessee has increased exponentially.
+
 Goldman (2004) compares contemporary criminal disenfranchisement to Jim Crow era literacy tests that prevented many African Americans from exercising their right to vote, and rightly so. Disenfranchisement creates a number of barriers to rights restoration that disproportionately impacts minorities who have been previously convicted of a felony even upon their release. The most cited barriers in the literature are financial obligations—including  outstanding fines, court costs, prison costs, and child support—as well as convoluted processes that vary from state to state, preventing many people from understanding how to restore their rights (Blessett, 2015; Goldman, 2004; Budd, Stammen, and Threadcraft, 2022; Burm, 2023). However, Blessett (2015) provides a comprehensive outline of at least 21 types of barriers to rights restoration that one may face, divided into five categories: financial hardships, confusion, limited access to the ballot, geographically diluted voting tactics, and subjective measures of eligibility (24). Cottrell, Herron, Rodriguez, and Smith (2019) argue that the biggest barrier of all is premature death and excessive incarceration of African Americans as a result of normalizing voting disenfranchisement. The implications are that these barriers disproportionately affect marginalized communities and violate the nation’s democratic values. Additionally, disenfranchisement of formerly incarcerated people convicted of felonies violates the National Voter Registration Act and the Equal Protection Clause (Budd, Stammen, and Threadcraft, 2022). 
 	
 Research in felony disenfranchisement most frequently explores who is affected, the reasons why people are affected, and the implications of disenfranchisement laws through discussions on legislature, policy, race and marginalization, historical context, incarceration, and violations of rights. However, there are many gaps in related literature that fail to acknowledge why people, especially legislators, argue that felony disenfranchisement is a good or necessary thing. Many researchers do not obtain quantitative research, and thus it is unknown how severely felony disenfranchisement impacts elections, especially by location. This project seeks to fill in some of these gaps by investigating the research question as follows: How many potential votes are lost due to incarceration and disenfranchisement in each county of the state of Tennessee? 
@@ -53,28 +54,80 @@ To mitigate these challenges, we have defined a minimum viable outcome in collab
 
 **Goal**
 The goal of the project is to determine how many votes are lost due to voter disenfranchisement in each county of Tennessee. 
-Successful Outcomes
 
-**Aspirational Outcome**
-Data from 2016 at the earliest; the most recent data possible is the ideal.  
-Data on felony conviction numbers by type from all Tennessee counties.
-Data that focuses specifically on Tennessee counties with demographics in detail. 
+**Successful Outcomes**
 
-**Minimum Viable Outcome**
-An estimate of the number of people impacted by county, paired with the narrative. 
-5 to 10 smaller counties, sorted by income; specifically the poorest counties, possibly combined with one or two high income counties or another contrasting demographic to compare and contrast. Look at income rather than race, poorer counties, because studies have also confirmed that disenfranchisement definitively impacts race. 
-Data from 2012 or later. 
-Reproducible, from a good source, literature review
+Aspirational Outcome
+
+1. Data from 2016 at the earliest; the most recent data possible is the ideal.  
+2. Data on felony conviction numbers by type from all Tennessee counties.
+3. Data that focuses specifically on Tennessee counties with demographics in detail. 
+
+Minimum Viable Outcome
+
+1. An estimate of the number of people impacted by county, paired with the narrative. 
+2. 5 to 10 smaller counties, sorted by income; specifically the poorest counties, possibly combined with one or two high income counties or another contrasting demographic to compare and contrast. 
+3. Look at income rather than race, poorer counties, because studies have also confirmed that disenfranchisement definitively impacts race. 
+4. Data from 2012 or later. 
+5. Reproducible, from a good source, literature review
 
 **Potential Roadblocks**
-Having no dataset or not enough data to answer our problem statement
-We only have older / out-of-date data.
-Because of not having enough data, we don’t have enough time to make sure our final project is well thought out and can have a positive impact.
-We cannot find specific and fact-based information on Tennessee Disenfranchisement specifically.
-Data set is too large for such a short time frame. 
+1. Having no dataset or not enough data to answer our problem statement
+2. We only have older / out-of-date data.
+3. Because of not having enough data, we don’t have enough time to make sure our final project is well thought out and can have a positive 
+impact.
+4. We cannot find specific and fact-based information on Tennessee Disenfranchisement specifically.
+5. Data set is too large for such a short time frame. 
 
 
 
 ### Product proposal
 
+The goal of this document is to outline the requirements for conducting an analysis on the impact of felony disenfranchisement on voting rights in Tennessee. This project aims to gather and analyze recent county-level data to quantify the number of individuals affected by voter disenfranchisement due to felony convictions. The findings will be used to inform policy discussions and advocacy efforts aimed at addressing disparities in voting rights restoration. 
+Our goal as a team is to identify and highlight the counties in Tennessee most affected by disenfranchisement. With the use of R and various data sets, we will calculate the number of disenfranchised people by county per the request of the client. We also aim to identify the barriers that make it difficult for people to vote. We have hypothesized that Legal Financial Obligations (LFOs) impose more significant barriers to exercising the right to vote compared to other barriers across counties in Tennessee. We will study this by conducting a comparative analysis between five to ten of the poorest counties, along with demographically contrasting counties to understand disparities. 
+
+**Product Requirements Document**
+**Project Objectives**
+Determine the number of votes lost due to disenfranchisement.
+Identify and analyze barriers to voting, with a focus on the impact of Legal Financial Obligations (LFOs) compared to other barriers across different counties.
+
+Use the findings to inform policy discussions and advocacy efforts aimed at addressing disparities in voting rights restoration in Tennessee.
+Highlight the counties in Tennessee with the highest numbers of disenfranchised individuals.
+
+**Project Partners **
+Free Hearts
+Free The Vote Coalition 
+Dr.Sekou Franklin 
+
+**Explanation of the End Product:**
+Detailed data collection and analysis at the county level, focusing on the number of individuals affected by voter disenfranchisement due to felony convictions. This analysis would cover demographic breakdowns to understand disparities.
+
+**Reason for the Product Being a Good Fit/Solution for the Problem:**
+The product is good because it aims to influence policy discussions and advocacy efforts by presenting clear evidence of the impact of felony disenfranchisement, thereby contributing to efforts aimed at reforming voting rights policies and promoting social justice.
+
+
 ### Project plan
+
+ The goal of this document is to outline the requirements for conducting an analysis on the impact of felony disenfranchisement on voting rights in Tennessee. This project aims to gather and analyze recent county-level data to quantify the number of individuals affected by voter disenfranchisement due to felony convictions. The findings will be used to inform policy discussions and advocacy efforts aimed at addressing disparities in voting rights restoration. 
+
+Our goal as a team is to identify and highlight the counties in Tennessee most affected by disenfranchisement. With the use of R and various data sets, we will calculate the number of disenfranchised people by county per the request of the client. We also aim to identify the barriers that make it difficult for people to vote. We have hypothesized that Legal Financial Obligations (LFOs) impose more significant barriers to exercising the right to vote compared to other barriers across counties in Tennessee. We will study this by conducting a comparative analysis between five to ten of the poorest counties, along with demographically contrasting counties to understand disparities. 
+
+
+**Project Objectives**
+Determine the number of votes lost due to disenfranchisement.
+Identify and analyze barriers to voting, with a focus on the impact of Legal Financial Obligations (LFOs) compared to other barriers across different counties.
+
+Use the findings to inform policy discussions and advocacy efforts aimed at addressing disparities in voting rights restoration in Tennessee.
+Highlight the counties in Tennessee with the highest numbers of disenfranchised individuals.
+
+**Project Partners **
+Free Hearts
+Free The Vote Coalition 
+Dr.Sekou Franklin 
+
+**Explanation of the End Product:**
+Detailed data collection and analysis at the county level, focusing on the number of individuals affected by voter disenfranchisement due to felony convictions. This analysis would cover demographic breakdowns to understand disparities.
+
+**Reason for the Product Being a Good Fit/Solution for the Problem:**
+The product is good because it aims to influence policy discussions and advocacy efforts by presenting clear evidence of the impact of felony disenfranchisement, thereby contributing to efforts aimed at reforming voting rights policies and promoting social justice.
+
