@@ -1,4 +1,4 @@
-[Here] (https://drive.google.com/file/d/1P5OIXrJoxUUQgsDO1v2saKCxcibms5JS/view?usp=drive_link) is the link to our Project Pitch
+[Here](https://drive.google.com/file/d/1P5OIXrJoxUUQgsDO1v2saKCxcibms5JS/view?usp=drive_link) is the link to our Project Pitch
 
 ## **Project Pitch**
 Project Title: Tennessee Disenfranchised
