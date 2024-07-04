@@ -16,6 +16,7 @@ Once the project concludes, We will include the link to our final dashboard here
 
 
 ### Literature Review
+
 We will include the link to our literature Review dashboard here. 
 
 Scholars readily agree that voter disenfranchisement perpetuates the racially exclusionary origins of the United States’ political process (Uggen, Larson, Shannon, and Stewart, 2023; Okechukwu, 2022; Manza and Uggen, 2004; Goldman, 2004; Burm, 2023; Blessett, 2015). Consequently, many studies find that voter disenfranchisement disproportionately impacts minority groups and particularly African Americans (Middlemass, 2006; King and Erickson, 2016; Cottrell, Herron, Rodriguez, and Smith, 2019; Burm, 2023; Budd and Threadcraft, 2022; Blessett, 2015; Betts-Gaston, Uggen, Larson, Shannon, and Stewart, 2022). The following literature review provides a conceptual definition of voter disenfranchisement, the implications of voter disenfranchisement, and the gaps in the literature.
