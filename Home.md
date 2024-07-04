@@ -120,7 +120,7 @@ Identify and analyze barriers to voting, with a focus on the impact of Legal Fin
 Use the findings to inform policy discussions and advocacy efforts aimed at addressing disparities in voting rights restoration in Tennessee.
 Highlight the counties in Tennessee with the highest numbers of disenfranchised individuals.
 
-**Project Partners **
+**Project Partners**
 Free Hearts
 Free The Vote Coalition 
 Dr.Sekou Franklin 
