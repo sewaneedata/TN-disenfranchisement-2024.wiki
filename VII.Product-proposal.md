@@ -5,7 +5,7 @@ Product Requirements Document Project Objectives Determine the number of votes l
 
 Use the findings to inform policy discussions and advocacy efforts aimed at addressing disparities in voting rights restoration in Tennessee. Highlight the counties in Tennessee with the highest numbers of disenfranchised individuals.
 
-**** Project Partners ****Free Hearts Free The Vote Coalition Dr.Sekou Franklin
+**Project Partners** Free Hearts Free The Vote Coalition Dr.Sekou Franklin
 
 Explanation of the End Product: Detailed data collection and analysis at the county level, focusing on the number of individuals affected by voter disenfranchisement due to felony convictions. This analysis would cover demographic breakdowns to understand disparities.
 
