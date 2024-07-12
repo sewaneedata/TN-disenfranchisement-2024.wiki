@@ -8,8 +8,8 @@ Welcome to the TN-disenfranchisement-2024 wiki!
 Once the project concludes, We will include the link to our final dashboard here. 
 
 ### Project contributors: 
-- Joseph Thomas, Jackson State University C'26
-- Kayla Ahrndt, Belmont University C'25
+- [Joseph Thomas III,](https://github.com/JosephDataN) Jackson State University C'26
+- [Kayla Ahrndt,](https://github.com/kayla-ahrndt/) Belmont University C'25
 - Khalilah Karriem, Jackson State University C'26
-- Santana Etchison, The University of the South C'27
-- Adri Silva, The University of the South C'24
+- [Santana Etchison,](https://github.com/santanaetch) The University of the South C'27
+- [Adri Silva,](https://github.com/adri-elle-silva) The University of the South C'24
