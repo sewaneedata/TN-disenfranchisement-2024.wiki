@@ -2,7 +2,7 @@ Welcome to the TN-disenfranchisement-2024 wiki!
 
 ### Summary of Project
 
-450,000 individuals in Tennessee are being denied their right to vote due to incarceration, disproportionately affecting Black voters. We are partnering with The Free the Vote Coalition and Free Hearts to determine which counties are the most affected by disenfranchisement. 
+An estimated 450,000 to 470,000 individuals in Tennessee are being denied their right to vote due to incarceration, disproportionately affecting Black voters. We are partnering with The Free the Vote Coalition and Free Hearts to determine which counties are the most affected by disenfranchisement. 
 
 ### Final Product
 Once the project concludes, we will include the link to our final product here. 
