@@ -10,6 +10,6 @@ Once the project concludes, we will include the link to our final product here.
 ### Project contributors: 
 - [Joseph Thomas III,](https://github.com/JosephDataN) Jackson State University C'26
 - [Kayla Ahrndt,](https://github.com/kayla-ahrndt/) Belmont University C'25
-- Khalilah Karriem, Jackson State University C'26
+- [Khalilah Karriem,](https://github.com/kkarriemk1234) Jackson State University C'26
 - [Santana Etchison,](https://github.com/santanaetch) The University of the South C'27
 - [Adri Silva,](https://github.com/adri-elle-silva) The University of the South C'24
